@@ -94,7 +94,7 @@ jobs:
           path: coverage
       # A fork's pull request gets no secret: it is analysed once merged.
       - if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         with:
           args: -Dsonar.qualitygate.wait=true
 
